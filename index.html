@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Final Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="brand">WebApp Portal</a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About Us</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="home" class="page-section active">
+      <h1>Welcome to Our Web Application</h1>
+      <p class="intro">
+        This website serves as a multi-section interactive portal built with HTML, CSS, and JavaScript.
+        Use the navigation above to switch between Home, About Us, and Contact Us, or manage entries below.
+      </p>
+
+      <form id="item-form">
+        <input type="text" id="item-name" placeholder="Enter item name" required />
+        <input type="text" id="item-category" placeholder="Enter category" required />
+        <button type="submit">Add Item</button>
+      </form>
+
+      <div class="controls">
+        <input type="text" id="search-input" placeholder="Filter by name or category..." />
+        <button type="button" id="load-sample-btn">Load Sample Data</button>
+      </div>
+
+      <ul id="item-list"></ul>
+    </section>
+
+    <section id="about" class="page-section">
+      <h2>About Us</h2>
+      <p>
+        We build clean, responsive, and interactive web applications using core front-end technologies
+        including semantic HTML5, modern CSS, and dynamic JavaScript.
+      </p>
+    </section>
+
+    <section id="contact" class="page-section">
+      <h2>Contact Us</h2>
+      <p>Have questions or feedback? Reach out using the form below.</p>
+      <form id="contact-form">
+        <input type="text" id="contact-name" placeholder="Your name" required />
+        <input type="email" id="contact-email" placeholder="Your email" required />
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="contact-status"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
